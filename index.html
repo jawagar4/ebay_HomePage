@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>eBay Inspired Homepage</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@40,400,0,0&icon_names=person" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class=" flex top-bar">
+    <a href="#">Sign in or register</a>
+    <a href="#">Daily Deals</a>
+    <a href="#">Brand Outlet</a>
+    <a href="#">Gift Cards</a>
+    <a href="#">Help & Contact</a>
+    <div class="top">
+      <a href="#">Sell</a>
+      <a href="#">
+        <section>
+          <option>Watchlist</option>
+        </section>
+      </a>
+      <a href="#">
+        <section>
+          <option>My ebay</option>
+        </section>
+      </a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class=" main-header">
+    <div class="logo ">e<span style="color:#f5af02">b</span><span style="color:#86c400">a</span><span style="color:#f04040">y</span></div>
+    <div class="search-box ">
+      <input type="text" placeholder="Search for anything" />
+      <select>
+        <option>All Categories</option>
+        <option>Electronics</option>
+        <option>Fashion</option>
+      </select>
+      <button>Search</button>
+    </div>
+    <div class="header-icons">
+     <span class="material-symbols-outlined">
+person
+</span>
+      <span>🛒</span>
+    </div>
+  </header>
+
+  <!-- Nav Bar -->
+  <nav class="nav-links">
+    <a href="#">eBay Live</a>
+    <a href="#">Saved</a>
+    <a href="#">Motors</a>
+    <a href="#">Electronics</a>
+    <a href="#">Collectibles</a>
+    <a href="#">Home & Garden</a>
+    <a href="#">Clothing</a>
+    <a href="#">Toys</a>
+    <a href="#">Business</a>
+    <a href="#">Jewelry</a>
+    <a href="#">Refurbished</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Looking for the one? It's here.</h1>
+      <p>Welcome to the largest online marketplace for collectibles.</p>
+      <button class="shop-now">Shop now</button>
+    </div>
+    <div class="hero-carousel">
+      <img id="carouselImage" src= "Product/img.png?text=Collectibles+1" alt="Collectibles" />
+      <div class="carousel-controls">
+        <button onclick="prevImage()">❮</button>
+        <button onclick="nextImage()">❯</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="Home.js"></script>
+
+
+ <!-- Footer -->
+     
+  <div class="banner">
+    <h2>Start with sneakers under $150</h2>
+    <p>Build your fit from the ground up with Nike, adidas, and more.</p>
+    <button onclick="shopNow()">Shop now</button>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <h3>Score these trending kicks</h3>
+      <a href="#">See all</a>
+    </div>
+    <div class="sneaker-list">
+      <div class="sneaker ">
+        <a href="#"><img src="Product/shoes.png" alt="Caitlin Clark x Nike Kobe 5 Protro" width="200" height="180" /></a>
+        <div class="sneaker-name">Caitlin Clark x Nike Kobe 5 Protro</div>
+      </div>
+      <div class="sneaker">
+        <a href="#"><img src="Product/shoes2.png" alt="Jordan 5 Retro OG Metallic Reimagined" width="200" height="180" /></a>
+        <div class="sneaker-name">Jordan 5 Retro OG Metallic Reimagined</div>
+      </div>
+      <div class="sneaker">
+        <a href="#"><img src="Product/shoes3.png" alt="Jordan 4 Retro White Cement 2025" width="200" height="180" /></a>
+        <div class="sneaker-name">Jordan 4 Retro White Cement 2025</div>
+      </div>
+      <div class="sneaker">
+        <a href="#"><img src="Product/shoes4.png" alt="Nike Kobe 6 Protro Total Orange" width="200" height="180" /></a>
+        <div class="sneaker-name">Nike Kobe 6 Protro Total Orange</div>
+      </div>
+      <div class="sneaker">
+        <a href="#"><img src="Product/shoes5.png" alt="Jordan 5 Retro Grape 2025" width="200" height="180" /></a>
+        <div class="sneaker-name">Jordan 5 Retro Grape 2025</div>
+      </div>
+      <div class="sneaker">
+        <a href="#"><img src="Product/shoes6.png" alt="Nike Kobe 6 Protro Dodgers" width="200" height="180" /></a>
+        <div class="sneaker-name">Nike Kobe 6 Protro Dodgers</div>
+      </div>
+      <div class="sneaker">
+        <a href="#"><img src="Product/shoes7.png" alt="Jordan 4 Retro SP x Nike SB Navy" width="200" height="180" /></a>
+        <div class="sneaker-name">Jordan 4 Retro SP x Nike SB Navy</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  
+
+  <h2>Trending in Sneakers</h2>
+
+  <div class="carousel-container">
+    <div class="arrow left" onclick="scrollCarousel(-1)">&#10094;</div>
+    <div class="carousel" id="sneakerCarousel">
+      <!-- Sneaker Item 1 -->
+      <div class="sneaker-card">
+        <a href="#"><img src="Product/nike.png" alt="Undefeated x Jordan 4"/></a>
+        <div class="heart-icon">&#9825;</div>
+        <div class="sneaker-info">
+          <div class="sneaker-title">Undefeated x Nike Air Jordan 4 Retro OG SP</div>
+          <div class="sneaker-price">$579.00</div>
+        </div>
+      </div>
+
+      <!-- Sneaker Item 2 -->
+      <div class="sneaker-card">
+        <a href="#"><img src="Product/adidas.png" alt="Jordan 1 High Off-White"/></a>
+        <div class="heart-icon">&#9825;</div>
+        <div class="sneaker-info">
+          <div class="sneaker-title">Air Jordan 1 High Off-White Chicago</div>
+          <div class="sneaker-price">$1,450.00</div>
+        </div>
+      </div>
+
+      <!-- Sneaker Item 3 -->
+      <div class="sneaker-card">
+        <a href="#"><img src="Product/shoes8.png" alt="Jordan 1 1985"/></a>
+        <div class="heart-icon">&#9825;</div>
+        <div class="sneaker-info">
+          <div class="sneaker-title">Air Jordan 1 Chicago 1985 OG</div>
+          <div class="sneaker-price">$1,499.90</div>
+        </div>
+      </div>
+
+      <!-- Sneaker Item 4 -->
+      <div class="sneaker-card">
+        <a href="#"><img src="Product/sneaker.png" alt="KAWS Cool Grey"/></a>
+        <div class="heart-icon">&#9825;</div>
+        <div class="sneaker-info">
+          <div class="sneaker-title">Jordan 4 Retro KAWS Cool Grey</div>
+          <div class="sneaker-price">$430.00</div>
+        </div>
+      </div>
+
+      <!-- Sneaker Item 5 -->
+      <div class="sneaker-card">
+        <a href="#"><img src="Product/ryka.png" alt="KAWS Black 2017"/></a>
+        <div class="heart-icon">&#9825;</div>
+        <div class="sneaker-info">
+          <div class="sneaker-title">Jordan 4 Retro KAWS Black 2017</div>
+          <div class="sneaker-price">$1,000.00</div>
+        </div>
+      </div>
+
+      <!-- Add more sneakers as needed -->
+    </div>
+    <div class="arrow right" onclick="scrollCarousel(1)">&#10095;</div>
+  </div>
+
+<!----- clothing section ---->
+
+  <div class="section">
+    <div class="section-header">
+      <h3>Finds for a great school year</h3>
+      <a href="#">See all</a>
+    </div>
+    <div class="sneaker-list">
+      <div class="sneaker ">
+        <a href="#"><img src="Product/men.png" alt="Caitlin Clark x Nike Kobe 5 Protro" width="200" height="180" /></a>
+        <div class="sneaker-name">Men's Fashion</div>
+      </div>
+      <div class="sneaker">
+        <a href="#"><img src="Product/women.png" alt="Jordan 5 Retro OG Metallic Reimagined" width="200" height="180" /></a>
+        <div class="sneaker-name">Women's Fashion</div>
+      </div>
+      <div class="sneaker">
+        <a href="#"><img src="Product/kids.png" alt="Jordan 4 Retro White Cement 2025" width="200" height="180" /></a>
+        <div class="sneaker-name">Kids' Fashion</div>
+      </div>
+      <div class="sneaker">
+        <a href="#"><img src="Product/phone.png" alt="Nike Kobe 6 Protro Total Orange" width="200" height="180" /></a>
+        <div class="sneaker-name">Mobile Phones under $500</div>
+      </div>
+      <div class="sneaker">
+        <a href="#"><img src="Product/home.png" alt="Jordan 5 Retro Grape 2025" width="200" height="180" /></a>
+        <div class="sneaker-name">Home Appliances</div>
+      </div>
+      <div class="sneaker">
+        <a href="#"><img src="Product/stationery.jpeg" alt="Nike Kobe 6 Protro Dodgers" width="200" height="180" /></a>
+        <div class="sneaker-name">Stationery</div>
+      </div>
+      <div class="sneaker">
+        <a href="#"><img src="Product/violin.png" alt="Jordan 4 Retro SP x Nike SB Navy" width="200" height="180" /></a>
+        <div class="sneaker-name">Musical Instruments</div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Footer -->
+
+<footer >
+  <div class="container">
+    <div class="row">
+      <!-- Buy -->
+      <div class="col-6 col-md-2">
+        <h6 class="fw-bold">Buy</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Registration</a></li>
+          <li><a href="#">Bidding & buying help</a></li>
+          <li><a href="#">Stores</a></li>
+          <li><a href="#">Creator Collections</a></li>
+          <li><a href="#">eBay for Charity</a></li>
+          <li><a href="#">Charity Shop</a></li>
+          <li><a href="#">Seasonal Sales</a></li>
+          <li><a href="#">eBay Gift Cards</a></li>
+        </ul>
+      </div>
+
+      <!-- Sell & Tools -->
+      <div class="col-6 col-md-2">
+        <h6 class="fw-bold">Sell</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Start selling</a></li>
+          <li><a href="#">How to sell</a></li>
+          <li><a href="#">Business sellers</a></li>
+          <li><a href="#">Affiliates</a></li>
+        </ul>
+        <h6 class="fw-bold mt-3">Tools & apps</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Developers</a></li>
+          <li><a href="#">Security center</a></li>
+          <li><a href="#">Site map</a></li>
+        </ul>
+      </div>
+
+      <!-- eBay companies & Social -->
+      <div class="col-6 col-md-2">
+        <h6 class="fw-bold">eBay companies</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">TCGplayer</a></li>
+        </ul>
+        <h6 class="fw-bold mt-3">Stay connected</h6>
+        <div class="social-icons">
+          <a href="#"><img src="https://img.icons8.com/ios-filled/24/facebook--v1.png" alt="Facebook" /></a>
+          <a href="#"><img src="https://img.icons8.com/ios-filled/24/twitterx--v1.png" alt="X" /></a>
+        </div>
+      </div>
+
+      <!-- About -->
+      <div class="col-6 col-md-3">
+        <h6 class="fw-bold">About eBay</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Company info</a></li>
+          <li><a href="#">News</a></li>
+          <li><a href="#">Investors</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Diversity & Inclusion</a></li>
+          <li><a href="#">Global Impact</a></li>
+          <li><a href="#">Government relations</a></li>
+          <li><a href="#">Advertise with us</a></li>
+          <li><a href="#">Policies</a></li>
+          <li><a href="#">Verified Rights Owner (VeRO)</a></li>
+          <li><a href="#">eCI Licenses</a></li>
+        </ul>
+      </div>
+
+      <!-- Help & Community -->
+      <div class="col-6 col-md-3">
+        <h6 class="fw-bold">Help & Contact</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Seller Center</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">eBay Returns</a></li>
+          <li><a href="#">Money Back Guarantee</a></li>
+        </ul>
+        <h6 class="fw-bold mt-3">Community</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Announcements</a></li>
+          <li><a href="#">eBay Community</a></li>
+          <li><a href="#">Business Podcast</a></li>
+        </ul>
+        <h6 class="fw-bold mt-3">eBay Sites</h6>
+        <div class="language-select">
+          <img src="https://flagcdn.com/w40/us.png" width="20" alt="USA" />
+          <select class="form-select border-0 p-0 bg-transparent">
+            <option>United States</option>
+            <option>Canada</option>
+            <option>UK</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom mt-4 text-center text-md-start">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <p class="mb-2 mb-md-0">© 1995–2025 eBay Inc. All Rights Reserved.</p>
+        <div>
+          <a href="#">Accessibility</a>
+          <a href="#">User Agreement</a>
+          <a href="#">Privacy</a>
+          <a href="#">Cookies</a>
+          <a href="#">AdChoice</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
